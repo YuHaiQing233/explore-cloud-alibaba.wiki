@@ -1,12 +1,10 @@
-### 第六步：分布式事务 Seata
-
-#### Seata Server 部署
-##### 1. 下载安装包
+## Seata Server 部署
+### 1. 下载安装包
 ```shell
 # 下载地址 https://github.com/seata/seata/releases
 ```
 
-##### 2. 建表
+### 2. 建表
 ```text
 全局事务会话信息由3块内容构成:
     全局事务表：global_table
@@ -14,7 +12,7 @@
     全局锁表：lock_table
 ```
 
-##### 3. 修改配置文件
+### 3. 修改配置文件
 ```shell
 # file.conf
 store.mode: 设置数据源
@@ -28,7 +26,7 @@ store.db:配置数据库相关的配置
 
 ![img.png](images/img_9.png)
 
-##### 4. 启动Seata Server
+### 4. 启动Seata Server
 ```shell
 
 # 后台启动命令
@@ -43,9 +41,9 @@ nohup sh seata-server.sh -h 127.0.0.1 &
 ```
 
 
-#### Seata Client集成
+## Seata Client集成
 
-##### 1. 添加Seata依赖
+### 1. 添加Seata依赖
 ```xml
 <!-- 分布式事务依赖 Seata -->
 <dependency>
@@ -65,7 +63,7 @@ nohup sh seata-server.sh -h 127.0.0.1 &
 </dependency>
 ```
 
-##### 2. 配置Seata相关属性
+### 2. 配置Seata相关属性
 ```yaml
 seata:
   enabled: true
@@ -85,7 +83,7 @@ seata:
       server-addr: 192.168.174.11:8848
 ```
 
-#### 3. 启动类上添加注解
+## 3. 启动类上添加注解
 ```java
 package com.explore.order;
 
@@ -111,7 +109,7 @@ public class OrderApplication {
 
 ```
 
-#### 4. 分布式事务的两种场景
+## 4. 分布式事务的两种场景
 
 ```yaml
 # 第一种：不处理分布式事务
@@ -122,7 +120,7 @@ public class OrderApplication {
 跨服务调用链中任何一个服务宕机或者服务熔断、降级，都能保存数据一致性
 ```
 
-#### 5. 业务代码
+## 5. 业务代码
 ```java
 /**
  * 下单业务
@@ -231,7 +229,7 @@ public class OrderController {
 
 ```
 
-#### 6. 什么是Seata?
+## 6. 什么是Seata?
 
 **什么是Seata?**
 
@@ -240,7 +238,7 @@ public class OrderController {
 
 ![img.png](images/img_10.png)
 
-#### 7. 分布式事务原理
+## 7. 分布式事务原理
 
 ```
 AT事务模式：
