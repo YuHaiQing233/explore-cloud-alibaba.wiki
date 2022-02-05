@@ -1,6 +1,6 @@
-### 第八步：服务链路跟踪(Sleuth<链路追踪器> + Zipkin<链路分析器>) 
+`第八步：服务链路跟踪(Sleuth<链路追踪器> + Zipkin<链路分析器>) `
 
-#### 1. 安装链路分析器 Zipkin
+## 1. 安装链路分析器 Zipkin
 ```shell
 # Zipkin下载地址: https://search.maven.org/search?q=a:zipkin-server ,zipkin-server-2.23.4-exec.jar
 
@@ -10,7 +10,7 @@ nohup java -jar zipkin-server-2.23.4-exec.jar &
 `启动成功,访问 http://192.168.174.11:9411/zipkin/`
 ![img.png](images/img_13.png)
 
-#### 2. Zipkin 客户端集成
+## 2. Zipkin 客户端集成
 ```xml
 <!-- 微服务链路跟踪 spring-cloud-starter-sleuth 可省略,spring-cloud-starter-zipkin依赖包含了前者 -->
 <dependency>
