@@ -1,20 +1,18 @@
-### 第四步：集成注册中心，Nacos
-
-#### 1. 搭建注册中心
+## 1. 搭建注册中心
 ```shell
 # a. 下载页面：https://github.com/alibaba/nacos/releases/download/2.0.3/nacos-server-2.0.3.tar.gz
 # b. 解压并移动到 /usr/local/nacos 目录
 # c. 进入/usr/local/nacos/bin | ./startup.sh  -m standalone, 启动单机版注册中心
 ```
 
-##### 启动成功,访问Nacos(http://192.168.174.11:8848/nacos  账号：nacos  密码：nacos)
-![img.png](images/img_6.png)
+### 启动成功,访问Nacos(http://192.168.174.11:8848/nacos  账号：nacos  密码：nacos)
+![](https://github.com/YuHaiQing233/explore-cloud-alibaba/blob/master/images/img_6.png)
 
-![img.png](images/img_7.png)
+![](https://github.com/YuHaiQing233/explore-cloud-alibaba/blob/master/images/img_7.png)
 
-#### 2. 服务向注册中心进行注册
+## 2. 服务向注册中心进行注册
 
-#### 添加注册中心依赖
+### 添加注册中心依赖
 ```xml
 <!-- 注册中心依赖 -->
 <dependency>
@@ -23,7 +21,7 @@
 </dependency>
 ```
 
-#### 设置注册中心相关配置
+### 设置注册中心相关配置
 ```yaml
 spring:
   cloud:
@@ -34,7 +32,7 @@ spring:
         password: nacos
 ```
 
-#### 启动类配置注解
+### 启动类配置注解
 ```java
 package com.explore.user;
 
@@ -59,5 +57,5 @@ public class UserApplication {
 }
 ```
 
-#### 所有服务相关的注册中心配置完成，启动后，如下图可知，服务已经注册成功！
-![img.png](images/img_0.png)
+### 所有服务相关的注册中心配置完成，启动后，如下图可知，服务已经注册成功！
+![](https://github.com/YuHaiQing233/explore-cloud-alibaba/blob/master/images/img_0.png)
