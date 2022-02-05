@@ -24,7 +24,7 @@ store.db:配置数据库相关的配置
 
 ```
 
-![img.png](images/img_9.png)
+![](https://github.com/YuHaiQing233/explore-cloud-alibaba/blob/master/images/img_9.png)
 
 ### 4. 启动Seata Server
 ```shell
