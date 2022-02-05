@@ -1,6 +1,4 @@
-### 第七步：集成Sentinel, 实现服务降级熔断、流量控制
-
-#### 1. 安装Sentinel控制台
+## 1. 安装Sentinel控制台
 ```shell
 # 参考文档: https://sentinelguard.io/zh-cn/docs/dashboard.html
 # 下载地址: https://github.com/alibaba/Sentinel/releases
@@ -9,14 +7,14 @@
 nohup java -jar sentinel-dashboard-1.8.2.jar &
 
 ```
-##### 启动成功后访问控制台 http://192.168.174.11:8080/#/login
+### 启动成功后访问控制台 http://192.168.174.11:8080/#/login
 `默认 账号: nacos 密码: nacos`
-![img.png](images/img_11.png)
-![img.png](images/img_12.png)
+![](https://github.com/YuHaiQing233/explore-cloud-alibaba/blob/master/images/img_11.png)
+![](https://github.com/YuHaiQing233/explore-cloud-alibaba/blob/master/images/img_12.png)
 
-#### 2. Sentinel 客户端配置
+## 2. Sentinel 客户端配置
 
-##### pom依赖
+### pom依赖
 ```xml
 <!-- 服务熔断、降级、限流 依赖 -->
 <dependency>
@@ -25,7 +23,7 @@ nohup java -jar sentinel-dashboard-1.8.2.jar &
 </dependency>
 ```
 
-#### application.yaml 配置
+## application.yaml 配置
 ```yaml
 spring:
   cloud:
@@ -42,7 +40,7 @@ feign:
 
 ```
 
-#### 业务实现
+## 业务实现
 
 `Feign接口业务逻辑及配置`
 ```java
