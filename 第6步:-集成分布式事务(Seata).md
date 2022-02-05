@@ -83,7 +83,7 @@ seata:
       server-addr: 192.168.174.11:8848
 ```
 
-## 3. 启动类上添加注解
+### 3. 启动类上添加注解
 ```java
 package com.explore.order;
 
