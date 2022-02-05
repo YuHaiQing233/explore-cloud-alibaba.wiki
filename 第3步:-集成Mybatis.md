@@ -1,6 +1,4 @@
-### 第三步：编写实体Bean，对象关系映射，连接数据源
-
-#### 1. 创建实体Bean
+## 1. 创建实体Bean
 ```java
 package com.explore.user.domain;
 
@@ -65,7 +63,7 @@ public class User implements Serializable {
 
 ```
 
-#### 2. 创建 实体Bean对应的Mapper 接口
+## 2. 创建 实体Bean对应的Mapper 接口
 ```java
 package com.explore.user.mapper;
 
@@ -108,7 +106,7 @@ public interface UserMapper {
 }
 ```
 
-#### 3. 创建 Mapper接口对应的*Mapper.xml 文件
+## 3. 创建 Mapper接口对应的*Mapper.xml 文件
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
@@ -143,7 +141,7 @@ public interface UserMapper {
 </mapper>
 ```
 
-#### 4. 编写具体业务逻辑
+## 4. 编写具体业务逻辑
 ```java
 package com.explore.user.service;
 
@@ -262,7 +260,7 @@ public class UserController {
 }
 ```
 
-#### 5. 编写配置文件
+## 5. 编写配置文件
 ```yaml
 server:
   port: 10001
@@ -293,7 +291,7 @@ mybatis:
 
 ```
 
-#### 6. 测试
+## 6. 测试
 ![img.png](images/img_5.png)
 
-#### 7. 如上述操作完成 产品服务与用户服务的接入数据源
+## 7. 如上述操作完成 产品服务与用户服务的接入数据源
