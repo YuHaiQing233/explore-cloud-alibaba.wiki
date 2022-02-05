@@ -23,7 +23,7 @@ nohup java -jar sentinel-dashboard-1.8.2.jar &
 </dependency>
 ```
 
-## application.yaml 配置
+### application.yaml 配置
 ```yaml
 spring:
   cloud:
@@ -40,7 +40,7 @@ feign:
 
 ```
 
-## 业务实现
+### 业务实现
 
 `Feign接口业务逻辑及配置`
 ```java
