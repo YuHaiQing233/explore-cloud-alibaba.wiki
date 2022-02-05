@@ -1,6 +1,6 @@
-### 第五步：服务远程调用 - OpenFeign,负载均衡 - LoadBalancer
+# 第五步：服务远程调用 - OpenFeign,负载均衡 - LoadBalancer
 
-##### 1. 添加相关依赖
+### 1. 添加相关依赖
 ```xml
 <!-- 远程调用，负载均衡依赖 -->
 <dependency>
@@ -13,7 +13,7 @@
 </dependency>
 ```
 
-#### 2. 编写Feign接口
+## 2. 编写Feign接口
 ```java
 package com.explore.order.feign;
 
@@ -48,7 +48,7 @@ public interface IUserFeign {
 
 `该接口类是为了调用外部服务定义的接口`
 
-#### 3. 配置启用OpenFeign注解
+## 3. 配置启用OpenFeign注解
 ```java
 package com.explore.order;
 
@@ -73,7 +73,7 @@ public class OrderApplication {
 }
 ```
 
-#### 4. 使用Feign接口实现远程调用
+## 4. 使用Feign接口实现远程调用
 ```java
 package com.explore.order.controller;
 
@@ -167,10 +167,10 @@ public class OrderController {
 
 ```
 
-#### 5. 调用结果
-![img_1.png](images/img_8.png)
+## 5. 调用结果
+![](https://github.com/YuHaiQing233/explore-cloud-alibaba/blob/master/images/img_8.png)
 
-#### 6. 关于负载均衡
+## 6. 关于负载均衡
 ```text
 OpenFeign 3.1.0版本，只需要引入LoadBalancer依赖，IUserFeign接口类中配置了服务名称即可，调用时会自动进行负载均衡，如需修改负载均衡策略，需额外配置。
 ```
