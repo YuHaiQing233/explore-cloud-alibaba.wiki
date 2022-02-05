@@ -1,6 +1,4 @@
-### 第九步：集成注册中心( Nacos Config Center)
-
-#### 1. 引入依赖
+## 1. 引入依赖
 ```xml
 <!-- 配置中心 -->
 <dependency>
@@ -14,7 +12,7 @@
 </dependency>
 ```
 
-#### 2. 编写配置
+## 2. 编写配置
 ```yaml
 
 # 读取配置中心中对应的配置文件 ${prefix}-${spring.profiles.active}.${file-extension}
@@ -37,7 +35,7 @@ spring:
         group: CLOUD_GROUP
 ```
 
-#### 3. 配置文件自动更新  @RefreshScope
+## 3. 配置文件自动更新  @RefreshScope
 ```text
 @RefreshScope
 该注解
