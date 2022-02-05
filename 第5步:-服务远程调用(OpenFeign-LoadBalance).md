@@ -1,6 +1,4 @@
-# 第五步：服务远程调用 - OpenFeign,负载均衡 - LoadBalancer
-
-### 1. 添加相关依赖
+## 1. 添加相关依赖
 ```xml
 <!-- 远程调用，负载均衡依赖 -->
 <dependency>
