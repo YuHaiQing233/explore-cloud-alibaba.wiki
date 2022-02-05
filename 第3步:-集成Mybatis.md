@@ -292,6 +292,6 @@ mybatis:
 ```
 
 ## 6. 测试
-![img.png](images/img_5.png)
+![](https://github.com/YuHaiQing233/explore-cloud-alibaba/blob/master/images/img_5.png)
 
 ## 7. 如上述操作完成 产品服务与用户服务的接入数据源
