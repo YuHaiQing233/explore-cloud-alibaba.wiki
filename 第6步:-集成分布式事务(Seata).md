@@ -109,7 +109,7 @@ public class OrderApplication {
 
 ```
 
-## 4. 分布式事务的两种场景
+### 4. 分布式事务的两种场景
 
 ```yaml
 # 第一种：不处理分布式事务
@@ -120,7 +120,7 @@ public class OrderApplication {
 跨服务调用链中任何一个服务宕机或者服务熔断、降级，都能保存数据一致性
 ```
 
-## 5. 业务代码
+### 5. 业务代码
 ```java
 /**
  * 下单业务
@@ -229,7 +229,7 @@ public class OrderController {
 
 ```
 
-## 6. 什么是Seata?
+### 6. 什么是Seata?
 
 **什么是Seata?**
 
@@ -238,7 +238,7 @@ public class OrderController {
 
 ![](https://github.com/YuHaiQing233/explore-cloud-alibaba/blob/master/images/img_10.png)
 
-## 7. 分布式事务原理
+### 7. 分布式事务原理
 
 ```
 AT事务模式：
